@@ -110,3 +110,15 @@ Feel free to suggest improvements or create issues if you find bugs.
 Abhijeet Sharma
 
 This project is licensed under MIT License.
+
+## Build directory
+
+Run these commands from a fresh clone. The application and its lockfile are in `project/`, not the repository root.
+
+```sh
+cd "project"
+npm ci
+npm run dev
+```
+
+Use the same directory as the base for a deployment build.
